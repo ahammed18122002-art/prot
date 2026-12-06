@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Cybersecurity, Web Development, and Digital Services by MD Ahammed.">
+  <title>Services | ECHO Cybersecurity & Digital Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js" defer></script>
+  
+  
+  
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="services">
+  <header class="topbar">
+    <div class="brand">
+      <a href="index.html"><img class="brand-logo-img" src="1.jpg" alt="ECHO Logo"></a>
+      <div>
+        <span><a href="admin.html" title="Admin Dashboard">MD</a> <a href="index.html" class="brand-name"><b>AHAMMED</b></a></span>
+        <span class="brand-sub">ECHO CYBERSECURITY</span>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle color theme">
+        <span id="themeIconWrap"><i class="fa-solid fa-moon"></i></span>
+        <span>Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="main-nav sticky-main-nav subpage-sticky-nav" aria-label="Primary Navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a class="active" href="services.html">Services</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="photos.html">Photos</a>
+    <a href="contact.html">Contact</a>
+    <a href="agency.html">Agency</a>
+  </nav>
+
+  <main class="container">
+    
+<section class="page-hero">
+  <p class="eyebrow">ECHO CYBERSECURITY & DIGITAL SERVICES</p>
+  <h1>Professional Cybersecurity, Web & Digital Services</h1>
+  <p class="lead">Practical, transparent technical assistance across web security auditing, malware remediation, custom web engineering, and everyday digital operations.</p>
+  <div class="cat-tabs" id="serviceCategoryTabs">
+    <button type="button" class="cat-tab active" data-cat="All">All Services</button>
+  </div>
+</section>
+
+<div id="servicesSectionsContainer"></div>
+
+<!-- Service Detail Lightbox -->
+<div id="serviceLightbox" class="lightbox" aria-hidden="true">
+  <div class="lightbox-card">
+    <button type="button" id="closeSrvLb" class="lb-close" aria-label="Close preview">×</button>
+    <img id="lbSrvImg" src="" referrerpolicy="no-referrer" alt="Service Preview">
+    <div id="lbSrvCat" class="srv-cat-label"></div>
+    <h3 id="lbSrvTitle" style="margin:4px 0 8px;font:800 20px Manrope;"></h3>
+    <p id="lbSrvDesc" style="margin:0 0 10px;font-size:14px;color:var(--text-soft);"></p>
+    <p id="lbSrvDetails" style="margin:0 0 14px;font-size:13px;color:var(--muted);"></p>
+    <ul id="lbSrvFeatures" class="srv-features" style="margin-bottom:18px;"></ul>
+    <a class="button button-primary" href="contact.html"><i class="fa-solid fa-paper-plane"></i> Request This Service</a>
+  </div>
+</div>
+
+<section class="panel cta-banner" style="margin-top:32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;">
+  <div>
+    <p class="eyebrow">NEED TAILORED ASSISTANCE?</p>
+    <h2 style="margin:4px 0 6px;font:800 22px Manrope;">Discuss Your Project or Security Assessment</h2>
+    <p style="margin:0;color:var(--text-soft);font-size:14px;">Every engagement begins with an honest scope review—no exaggerated guarantees, just clear technical execution.</p>
+  </div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;">
+    <a id="srvWaBtn" class="button button-primary" href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    <a class="button button-soft" href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Page</a>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <span id="footerText">© 2027 MD Ahammed · ECHO Cybersecurity & Digital Services. All rights reserved.</span>
+    <span id="footerTagline">Securing digital infrastructure & crafting modern web experiences.</span>
+  </footer>
+
+  
+</body>
+</html>

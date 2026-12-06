@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Contact MD Ahammed and ECHO Cybersecurity & Digital Services.">
+  <title>Contact | MD Ahammed · ECHO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js" defer></script>
+  
+  
+  
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="contact">
+  <header class="topbar">
+    <div class="brand">
+      <a href="index.html"><img class="brand-logo-img" src="1.jpg" alt="ECHO Logo"></a>
+      <div>
+        <span><a href="admin.html" title="Admin Dashboard">MD</a> <a href="index.html" class="brand-name"><b>AHAMMED</b></a></span>
+        <span class="brand-sub">ECHO CYBERSECURITY</span>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle color theme">
+        <span id="themeIconWrap"><i class="fa-solid fa-moon"></i></span>
+        <span>Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="main-nav sticky-main-nav subpage-sticky-nav" aria-label="Primary Navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="photos.html">Photos</a>
+    <a class="active" href="contact.html">Contact</a>
+    <a href="agency.html">Agency</a>
+  </nav>
+
+  <main class="container">
+    
+<section class="page-hero">
+  <p class="eyebrow">GET IN TOUCH</p>
+  <h1>Contact MD Ahammed & ECHO</h1>
+  <p class="lead" id="contactNote">Reach out via WhatsApp, Messenger, or Email to discuss security audits, website recovery, web development, or digital support.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;">
+    <a id="ctWaBtn" class="button button-primary" href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+    <a id="ctMsgBtn" class="button button-soft" href="https://m.me/your-profile" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-messenger"></i> Message on Messenger</a>
+    <a id="ctMailBtn" class="button button-soft" href="mailto:hello@example.com"><i class="fa-regular fa-envelope"></i> Send Email</a>
+  </div>
+</section>
+
+<div class="contact-grid">
+  <section class="panel">
+    <h2 style="margin:0 0 16px;font:700 20px Manrope;">Direct Contact Channels</h2>
+    <div class="contact-details">
+      <div class="cd-row"><i class="fa-regular fa-envelope"></i><div><b>Email</b><span id="dispEmail">hello@example.com</span></div></div>
+      <div class="cd-row"><i class="fa-solid fa-phone"></i><div><b>Phone / WhatsApp</b><span id="dispPhone">+880 1XXX-XXXXXX</span></div></div>
+      <div class="cd-row"><i class="fa-solid fa-location-dot"></i><div><b>Location</b><span id="dispLocation">Bangladesh</span></div></div>
+      <div class="cd-row"><i class="fa-regular fa-clock"></i><div><b>Response Time</b><span id="dispResponse">Typically responds within a few hours</span></div></div>
+    </div>
+
+    <hr style="border:0;border-top:1px solid var(--subtle-border);margin:20px 0;">
+    <h3 style="margin:0 0 12px;font:700 16px Manrope;">Official Profiles</h3>
+    <div id="contactSocialList" class="social-cards"></div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin:0 0 8px;font:700 20px Manrope;">Quick Inquiry Composer</h2>
+    <p style="margin:0 0 16px;font-size:13px;color:var(--muted);">Compose your message below to open a pre-filled email directly in your mail client.</p>
+    <form id="quickMailForm" class="c-form">
+      <div class="c-field">
+        <label for="inqName">Your Name *</label>
+        <input id="inqName" required placeholder="Enter your name">
+      </div>
+      <div class="c-field">
+        <label for="inqService">Service Needed</label>
+        <input id="inqService" placeholder="e.g. Website Security Audit, Web Design, Malware Removal">
+      </div>
+      <div class="c-field">
+        <label for="inqMsg">Project or Issue Details *</label>
+        <textarea id="inqMsg" required placeholder="Briefly describe your website or requirements..."></textarea>
+      </div>
+      <button type="submit" class="button button-primary"><i class="fa-solid fa-paper-plane"></i> Open Email Draft</button>
+    </form>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <span id="footerText">© 2027 MD Ahammed · ECHO Cybersecurity & Digital Services. All rights reserved.</span>
+    <span id="footerTagline">Securing digital infrastructure & crafting modern web experiences.</span>
+  </footer>
+
+  
+</body>
+</html>

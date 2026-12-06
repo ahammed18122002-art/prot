@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Photo gallery of MD Ahammed and ECHO Cybersecurity & Digital Services.">
+  <title>Photos | MD Ahammed · ECHO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js" defer></script>
+  
+  
+  
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="photos">
+  <header class="topbar">
+    <div class="brand">
+      <a href="index.html"><img class="brand-logo-img" src="1.jpg" alt="ECHO Logo"></a>
+      <div>
+        <span><a href="admin.html" title="Admin Dashboard">MD</a> <a href="index.html" class="brand-name"><b>AHAMMED</b></a></span>
+        <span class="brand-sub">ECHO CYBERSECURITY</span>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle color theme">
+        <span id="themeIconWrap"><i class="fa-solid fa-moon"></i></span>
+        <span>Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="main-nav sticky-main-nav subpage-sticky-nav" aria-label="Primary Navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="certificates.html">Certificates</a>
+    <a class="active" href="photos.html">Photos</a>
+    <a href="contact.html">Contact</a>
+    <a href="agency.html">Agency</a>
+  </nav>
+
+  <main class="container">
+    
+<section class="page-hero">
+  <p class="eyebrow">VISUAL GALLERY</p>
+  <h1>Photos & Brand Visuals</h1>
+  <p class="lead">Square 1:1 curated gallery featuring brand emblems, workspace captures, and visual highlights. Click any image for full-screen view.</p>
+</section>
+
+<div id="photosGrid" class="photos-grid"></div>
+
+<div id="photoLightbox" class="lightbox" aria-hidden="true">
+  <div class="lightbox-card">
+    <button type="button" id="closePhotoLb" class="lb-close" aria-label="Close preview">×</button>
+    <img id="lbPhotoImg" src="" alt="Photo Preview">
+    <div class="lb-caption">
+      <h3 id="lbPhotoTitle"></h3>
+      <p id="lbPhotoDesc"></p>
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <span id="footerText">© 2027 MD Ahammed · ECHO Cybersecurity & Digital Services. All rights reserved.</span>
+    <span id="footerTagline">Securing digital infrastructure & crafting modern web experiences.</span>
+  </footer>
+
+  
+</body>
+</html>

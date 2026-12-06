@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Certificates and credentials earned by MD Ahammed.">
+  <title>Certificates | MD Ahammed · ECHO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js" defer></script>
+  
+  
+  
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="certificates">
+  <header class="topbar">
+    <div class="brand">
+      <a href="index.html"><img class="brand-logo-img" src="1.jpg" alt="ECHO Logo"></a>
+      <div>
+        <span><a href="admin.html" title="Admin Dashboard">MD</a> <a href="index.html" class="brand-name"><b>AHAMMED</b></a></span>
+        <span class="brand-sub">ECHO CYBERSECURITY</span>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle color theme">
+        <span id="themeIconWrap"><i class="fa-solid fa-moon"></i></span>
+        <span>Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="main-nav sticky-main-nav subpage-sticky-nav" aria-label="Primary Navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a class="active" href="certificates.html">Certificates</a>
+    <a href="photos.html">Photos</a>
+    <a href="contact.html">Contact</a>
+    <a href="agency.html">Agency</a>
+  </nav>
+
+  <main class="container">
+    
+<section class="page-hero">
+  <p class="eyebrow">CREDENTIALS &amp; TRAINING</p>
+  <h1>Certificates &amp; Verified Credentials</h1>
+  <p class="lead">Completed cybersecurity specializations, ethical hacking labs, IT automation, web development, and business credentials earned by MD Ahammed. Click any certificate to preview in full resolution or verify online.</p>
+  <div class="certs-toolbar">
+    <div class="cert-cat-tabs" id="certCategoryTabs"></div>
+    <label class="cert-search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input id="certSearchInput" type="search" placeholder="Search certificates, Google, EC-Council, Excel..." aria-label="Search certificates">
+    </label>
+  </div>
+</section>
+
+<div class="certs-summary-bar">
+  <span id="certsCountLabel">Loading certificates…</span>
+  <span>Click any card for full-resolution preview &amp; Coursera Verification</span>
+</div>
+
+<div id="certsGrid" class="certs-grid"></div>
+
+<!-- Lightbox Modal -->
+<div id="certLightbox" class="lightbox" aria-hidden="true">
+  <div class="lightbox-card">
+    <button type="button" id="closeCertLb" class="lb-close" aria-label="Close preview">×</button>
+    <img id="lbCertImg" src="" alt="Certificate Preview" referrerPolicy="no-referrer">
+    <div class="lb-caption">
+      <h3 id="lbCertTitle"></h3>
+      <p id="lbCertMeta"></p>
+      <div class="lb-actions" id="lbCertActions"></div>
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <span id="footerText">© 2027 MD Ahammed · ECHO Cybersecurity & Digital Services. All rights reserved.</span>
+    <span id="footerTagline">Securing digital infrastructure & crafting modern web experiences.</span>
+  </footer>
+
+  
+</body>
+</html>
